@@ -1,0 +1,36 @@
+# ---------- EasyEDA Pro ----------
+# Automatic backups (git keeps the history now)
+*_backup/
+*.epro2
+
+# ---------- KiCad ----------
+# Local history, caches, lock files
+.history/
+*-backups/
+fp-info-cache
+*.lck
+# Manual snapshots before edits - replaced by git commits
+*.before-*
+*.orig
+*.bak
+# Fabrication outputs (regenerated)
+gerber/
+*.gbr
+*.drl
+*-job.gbrjob
+
+# ---------- Archives and old versions ----------
+*.zip
+*.7z
+old/
+
+# ---------- Arduino build output ----------
+build/
+*.hex
+*.elf
+*.bin
+
+# ---------- Windows / Office ----------
+Thumbs.db
+desktop.ini
+~$*
